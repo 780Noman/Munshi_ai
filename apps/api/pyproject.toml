@@ -1,0 +1,45 @@
+[project]
+name = "munshi-api"
+version = "0.1.0"
+description = "Munshi AI — FastAPI service: WhatsApp webhooks, REST API, LangGraph agent"
+requires-python = ">=3.12"
+dependencies = [
+    "munshi-shared",
+    "fastapi>=0.111",
+    "uvicorn[standard]>=0.30",
+    "asyncpg>=0.29",
+    "redis>=5.0",
+    "httpx>=0.27",
+    "pydantic>=2.7",
+    "litellm>=1.40",
+    "langgraph>=0.2",
+    "sentry-sdk[fastapi]>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.23",
+    "hypothesis>=6.100",
+    "ruff>=0.4",
+    "mypy>=1.10",
+    "time-machine>=2.14",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["munshi_api*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true

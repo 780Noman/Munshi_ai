@@ -1,0 +1,33 @@
+{
+  "vertical": "clinic",
+  "templates": [
+    {
+      "name": "appt_reminder_48h",
+      "category": "utility",
+      "lang": "en",
+      "body": "Reminder: your {{1}} appointment at {{2}} is on {{3}}. Reply 1 to confirm, 2 to reschedule. Please bring previous reports.",
+      "variables": ["service", "business", "datetime"]
+    },
+    {
+      "name": "appt_confirmed",
+      "category": "utility",
+      "lang": "en",
+      "body": "Confirmed ✅ {{1}} with {{2}} on {{3}}.",
+      "variables": ["service", "doctor", "datetime"]
+    },
+    {
+      "name": "deposit_request",
+      "category": "utility",
+      "lang": "en",
+      "body": "To secure your {{1}} appointment, please send the deposit of Rs {{2}} and reply with the TRX ID.",
+      "variables": ["service", "amount"]
+    },
+    {
+      "name": "followup_due",
+      "category": "utility",
+      "lang": "en",
+      "body": "Your follow-up for {{1}} is due. Reply YES to see available times at {{2}}.",
+      "variables": ["service", "business"]
+    }
+  ]
+}

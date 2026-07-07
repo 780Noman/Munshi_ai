@@ -1,0 +1,26 @@
+{
+  "vertical": "academy",
+  "templates": [
+    {
+      "name": "appt_reminder_48h",
+      "category": "utility",
+      "lang": "en",
+      "body": "Reminder: {{1}} at {{2}} is scheduled for {{3}}. Reply 1 to confirm, 2 to reschedule.",
+      "variables": ["class", "academy", "datetime"]
+    },
+    {
+      "name": "demo_confirmed",
+      "category": "utility",
+      "lang": "en",
+      "body": "Confirmed ✅ demo class for {{1}} on {{2}} at {{3}}.",
+      "variables": ["program", "datetime", "academy"]
+    },
+    {
+      "name": "parent_update",
+      "category": "utility",
+      "lang": "en",
+      "body": "Update from {{1}}: {{2}}",
+      "variables": ["academy", "update_text"]
+    }
+  ]
+}

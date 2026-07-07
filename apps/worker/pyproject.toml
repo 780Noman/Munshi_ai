@@ -1,0 +1,19 @@
+[project]
+name = "munshi-worker"
+version = "0.1.0"
+description = "Munshi AI — arq worker: reminder ladder, hold expiry, waitlist, digests, retention"
+requires-python = ">=3.12"
+dependencies = [
+    "munshi-shared",
+    "munshi-api",
+    "arq>=0.26",
+    "httpx>=0.27",
+    "sentry-sdk>=2.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["munshi_worker*"]

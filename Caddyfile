@@ -1,0 +1,5 @@
+# Replace api.example.pk with the real domain before deploy.
+api.example.pk {
+	encode gzip
+	reverse_proxy api:8000
+}

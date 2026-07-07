@@ -1,0 +1,70 @@
+{
+  "vertical": "salon",
+  "note": "Pre-approved-style template library (PLAN §10). Utility-first: no promotional language in utility templates — a discount code makes it marketing (F7).",
+  "templates": [
+    {
+      "name": "appt_reminder_48h",
+      "category": "utility",
+      "lang": "en",
+      "body": "Reminder: your {{1}} appointment at {{2}} is on {{3}}. Reply 1 to confirm, 2 to reschedule.",
+      "variables": ["service", "business", "datetime"]
+    },
+    {
+      "name": "appt_reminder_48h_ur",
+      "category": "utility",
+      "lang": "ur",
+      "body": "یاد دہانی: آپ کی {{1}} اپائنٹمنٹ {{2}} میں {{3}} کو ہے۔ تصدیق کے لیے 1، وقت بدلنے کے لیے 2 لکھیں۔",
+      "variables": ["service", "business", "datetime"]
+    },
+    {
+      "name": "appt_confirmed",
+      "category": "utility",
+      "lang": "en",
+      "body": "Confirmed ✅ {{1}} at {{2}} on {{3}}. See you!",
+      "variables": ["service", "business", "datetime"]
+    },
+    {
+      "name": "appt_rescheduled",
+      "category": "utility",
+      "lang": "en",
+      "body": "Update: your {{1}} appointment at {{2}} is now on {{3}}.",
+      "variables": ["service", "business", "datetime"]
+    },
+    {
+      "name": "deposit_request",
+      "category": "utility",
+      "lang": "en",
+      "body": "To secure your {{1}} booking, please send the deposit of Rs {{2}} and reply with the TRX ID.",
+      "variables": ["service", "amount"]
+    },
+    {
+      "name": "waitlist_offer",
+      "category": "utility",
+      "lang": "en",
+      "body": "A slot for {{1}} just opened on {{2}}. Reply YES within 15 minutes to take it.",
+      "variables": ["service", "datetime"]
+    },
+    {
+      "name": "review_ask",
+      "category": "utility",
+      "lang": "en",
+      "body": "How was your {{1}} today at {{2}}? Reply with a rating from 1 to 5.",
+      "variables": ["service", "business"]
+    },
+    {
+      "name": "rebook_nudge",
+      "category": "utility",
+      "lang": "en",
+      "body": "It's been a while since your last {{1}} at {{2}}. Reply YES to see available times.",
+      "variables": ["service", "business"]
+    },
+    {
+      "name": "monthly_offer",
+      "category": "marketing",
+      "lang": "en",
+      "body": "{{1}} at {{2}}: {{3}}. Reply STOP to opt out.",
+      "variables": ["offer_title", "business", "offer_text"],
+      "note": "ONLY sent via owner-approved broadcast with cost preview. Never automatic (F5)."
+    }
+  ]
+}
